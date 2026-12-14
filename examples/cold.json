@@ -1,0 +1,3 @@
+{"model":{"display_name":"Sonnet"},"context_window":{"used_percentage":93},"cost":{"total_cost_usd":0.87},
+"rate_limits":{"spend_limit":{"used_percentage":40}},
+"prompt_cache":{"warm":false,"ttl":"5m","expires_at":null,"requests":12,"misses":3,"hit_ratio":0.85,"recache_tokens_if_cold":1234567,"last_miss_cause":{"causes":["ttl_expired_5m"]},"miss_causes":{"tools_changed":2,"ttl_expired_5m":1}}}

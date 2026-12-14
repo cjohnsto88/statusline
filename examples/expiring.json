@@ -1,0 +1,3 @@
+{"model":{"display_name":"Opus"},"context_window":{"used_percentage":71},"cost":{"total_cost_usd":3.5},
+"rate_limits":{"spend_limit":{"used_percentage":62.8,"used_usd":314.12,"limit_usd":500}},
+"prompt_cache":{"warm":true,"ttl":"1h","expires_at":1765700179,"requests":30,"misses":1,"hit_ratio":0.88,"recache_tokens_if_cold":140000,"last_miss_at":1765699400,"last_miss_cause":{"causes":["tools_changed"],"tools_added":2,"tools_removed":0},"miss_causes":{"tools_changed":1}}}

@@ -1,0 +1,2 @@
+{"model":{"display_name":"Opus"},"context_window":{"used_percentage":30},"cost":{"total_cost_usd":0.5},
+"prompt_cache":{"warm":true,"ttl":"5m","expires_at":1765700045,"requests":5,"misses":1,"hit_ratio":0.8,"recache_tokens_if_cold":null,"last_miss_cause":null}}

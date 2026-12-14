@@ -1,0 +1,3 @@
+{"model":{"display_name":"Opus"},"context_window":{"used_percentage":42.7},"cost":{"total_cost_usd":1.234},
+"rate_limits":{"five_hour":{"used_percentage":23.5},"seven_day":{"used_percentage":41.2}},
+"prompt_cache":{"warm":true,"ttl":"1h","expires_at":1765703120,"requests":20,"misses":0,"hit_ratio":0.94,"recache_tokens_if_cold":140000,"last_miss_cause":null,"miss_causes":{}}}
